@@ -1,6 +1,6 @@
 # Welcome
 
-As an analyst in the banking industry, I use data to deliver actionable insights to better help customers and executives.
+As a Data Analyst in the financial services industry, I have built a strong foundation in partnering with internal stakeholders to translate business needs into actionable, data-driven insights. With over 5 years in the financial services industry, I have developed a deep understanding of how data can be leveraged to solve complex problems, improve operational efficiency, and support strategic decision-making.
 
 
 
