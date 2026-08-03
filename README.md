@@ -1,31 +1,25 @@
 # Welcome
 
-As a Data Analyst in the financial services industry, I have built a strong foundation in partnering with internal stakeholders to translate business needs into actionable, data-driven insights. With over 5 years in the financial services industry, I have developed a deep understanding of how data can be leveraged to solve complex problems, improve operational efficiency, and support strategic decision-making.
+Hello!
 
+I'm a Data Analyst in the financial services industry with 5 years of experience supporting member-focused analytics and transforming complex data into actionable business insights. I partner with stakeholders to support decision-making and uncover opportunities through analytics.
 
+I'm passionate about data visualization, SQL development, and building reproducible analytics workflows. I'm continually expanding my skills in Python, data engineering practices, and cloud analytics.
 
-## Skills 
+## Technical Skills 
 
-Software & Data Visualization
+* Languages: SQL, Python
+* Visualization: Power BI, Excel
+* Tools and Platforms: Snowflake, GitHub, Jupyter Notebook, VS Code
 
-* Excel 
-* Tableau
-* Power BI
+## Currently Learning
+* Data engineering fundamentals with Snowflake and dbt
+* Financial and accounting fundamentals
+* Improving Power BI dashboard design
 
-Languages 
-
-* SQL 
-* Python
-* R 
-
-Environments 
-
-* GitHub 
-* Jupyter Notebook
-* VS Code
-* Snowflake
-
-
+## Interests
+* Predictive Analytics
+* Financial Analytics
 
 
 
