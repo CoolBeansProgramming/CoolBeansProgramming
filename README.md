@@ -1,5 +1,5 @@
 
-# Hi, I'm a Data Analyst
+# Hi!
 
 I'm a Data Analyst in the financial services industry passionate about transforming complex data into meaningful insights and scalable data solutions. I specialize in building reliable data pipelines, developing analytics-ready datasets, and creating interactive dashboards that empower data-driven decision-making.
 
