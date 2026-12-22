@@ -7,7 +7,7 @@ My work focuses on bridging the gap between business needs and technical solutio
 
 ## Technical Skills
 
-- Programming Languages:** SQL, Python (Pandas)
+- **Programming Languages:** SQL, Python (Pandas)
 - **Data Warehousing & Transformation:** Snowflake, dbt
 - **Business Intelligence:** Power BI, Microsoft Microsoft Excel
 
